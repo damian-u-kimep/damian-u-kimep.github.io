@@ -35,16 +35,64 @@
         <h1 class="section-title">Projects</h1>
         <div class="section-line"></div>
       </div>
+
+      <div style="display: flex; flex-direction: column; gap: 32px;">
+
+        <!-- Project 1 -->
+        <article class="about-card" style="font-family: var(--font-sans);">
+          <div class="terminal-header" style="align-items: center; justify-content: space-between;">
+            <div style="display: flex; gap: 6px;">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <span class="tag">Week 11.2 Classwork</span>
+          </div>
+
+          <h2 style="font-size: 1.25rem; margin-bottom: 16px; color: var(--text-primary);">
+            1. City Sales &amp; SUMIF Check
+          </h2>
+
+          <img
+            src="chart1.png"
+            alt="Table of last months customer orders and total sales by city in Excel"
+            style="display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border-color); margin-bottom: 16px;"
+          />
+
+          <p style="color: var(--text-secondary); font-size: 0.98rem; line-height: 1.75;">
+            The question was to find total sales for each city and see which customer spent the most last month. I gave the order table to an AI assistant and then verified its city totals in Excel using the SUMIF formula. I found that Almaty had the highest sales at 5,755,000 tenge (next is Astana at 2,635,000 and Shymkent at 1,780,000), and Medeu Architects was the top customer.
+          </p>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="about-card" style="font-family: var(--font-sans);">
+          <div class="terminal-header" style="align-items: center; justify-content: space-between;">
+            <div style="display: flex; gap: 6px;">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <span class="tag">Classwork 3.2</span>
+          </div>
+
+          <h2 style="font-size: 1.25rem; margin-bottom: 16px; color: var(--text-primary);">
+            2. Orders Over 40,000 &amp; Prompting
+          </h2>
+
+          <img
+            src="chart2.png"
+            alt="Orders table showing rows 2 to 25 and the count of 7 orders over 40000"
+            style="display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border-color); margin-bottom: 16px;"
+          />
+
+          <p style="color: var(--text-secondary); font-size: 0.98rem; line-height: 1.75;">
+            The question was how many orders in the table had a total over 40000 and how well AI writes formulas when given clear column and row details. I gave AI the column and row details for rows 2 to 25 and checked the answer by hand in the sheet. I found 7 orders over 40000 and saw that clear prompts work much better than vague ones.
+          </p>
+        </article>
+
+      </div>
     </section>
   </main>
-
- <img src="chart1.png" alt="Table of last months customer orders and total sales by city in Excel">
-The question was to find total sales for each city and see which customer spent the most last month.
-I gave the order table to an AI assistant and then verified its city totals in Excel using the SUMIF formula.
-I found that Almaty had the highest sales at 5,755,000 tenge (next is Astana at 2,635,000 and Shymkent at 1,780,000), and Medeu Architects was the top customer
-
- <img src="chart2.png" alt="Orders table showing rows 2 to 25 and the count of 7 orders over 40000">
-The question was how many orders in the table had a total over 40000 and how well Ai writes formulas when given clear column and row details. I gave Ai the column and row details for rows 2 to 25 and checked the answer by hand in the sheet. I found 7 orders over 40000 and saw that clear prompts work much better than vague ones.
 
   <footer>
     <div class="container">
